@@ -3,7 +3,7 @@ This solution allow users to upload PDF file to server using Web API call as JQu
 
 ### Features in this Release
 The release of this application supports the following features.
-* REST enabled Web API.
+* REST enabled [Web API](http://www.asp.net/web-api).
 * Allow user to upload PDF file to server.
 * Verify the uploaded file for valid PDF.
 * Display progressbar while processing.
