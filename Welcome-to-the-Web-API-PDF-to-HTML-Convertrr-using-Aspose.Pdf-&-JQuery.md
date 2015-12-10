@@ -12,6 +12,60 @@ The release of this application supports the following features.
 * Display generated HTML in client web browser.
 * Jquery file upload, progressbar, HTML display
 
+### JQuery Code
+    <script type="text/javascript">
+
+        $(document).ready(function () {
+
+            $('#btnUploadFile').on('click', function () {
+
+                // jquery Progress bar function. 
+                $("#progressbar").progressbar({ value: 0 });
+                var progressbar = $("#progressbar");
+
+                progressbar.progressbar({
+                    value: false,
+                    complete: function () {
+                        progressLabel.text("Complete!");
+                    }
+                });
+                document.getElementById('product').innerHTML = '';
+                var data = new FormData();
+
+                var files = $("#fileUpload").get(0).files;
+
+                // Add the uploaded image content to the form data collection
+                if (files.length > 0) {
+                    data.append("UploadedPDF", files[0]);
+                }
+                // Make Ajax request with the contentType = false, and procesDate = false
+                var ajaxRequest = $.ajax({
+                    type: "POST",
+                    url: "http://localhost:5879/api/PDFtoHTML/ConvertPDFtoHTMLAndView",
+                    contentType: false,
+                    processData: false,
+                    data: data
+                });
+
+                ajaxRequest.done(function (responseData, textStatus) {
+                    if (textStatus == 'success') {
+                        if (responseData != null) {
+                            if (responseData.Key) {
+                                $("#fileUpload").val('');
+                                document.getElementById('product').innerHTML = responseData.Value;
+                                $("#progressbar").progressbar({ value: 100 });
+                            } else {
+                                $('#product').text(responseData.Value);
+                            }
+                        }
+                    } else {
+                        $('#product').text(responseData.Value);
+                    }
+                });
+            });
+        });
+    </script>
+
 ![PDF to HTML Converter](http://picpaste.com/pics/PDFtoHTML-WZUDvGVj.1449754546.png)
 
 ### System Requirements
