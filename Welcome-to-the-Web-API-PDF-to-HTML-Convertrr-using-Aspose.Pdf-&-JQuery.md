@@ -12,7 +12,7 @@ The release of this application supports the following features.
 * Display generated HTML in client web browser.
 * Jquery file upload, progressbar, HTML display
 
-![Screen Shot](http://picpaste.com/PDFtoHTML-dbpo5THT.png)
+![PDF to HTML Converter](http://picpaste.com/pics/PDFtoHTML-WZUDvGVj.1449754546.png)
 
 ### System Requirements
 In order to setup Web API PDF to HTML Convertrr using Aspose.Pdf & JQuery solution you need to have the following requirements met:
