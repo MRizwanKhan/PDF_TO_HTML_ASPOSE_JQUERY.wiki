@@ -13,6 +13,10 @@ The release of this application supports the following features.
 * Display generated HTML in client web browser.
 * Jquery file upload, progressbar, HTML display
 
+### REST Web API Architecture
+[REST Web API Architecture](http://picpaste.com/pics/RESTWebAPIArchitecture-a6hrCmUm.1449832692.PNG)
+![REST Web API Architecture](http://picpaste.com/pics/RESTWebAPIArchitecture-a6hrCmUm.1449832692.PNG)
+
 ### JQuery Code
     <script type="text/javascript">
 
@@ -67,6 +71,7 @@ The release of this application supports the following features.
         });
     </script>
 
+[PDF to HTML Converter](http://picpaste.com/pics/PDFtoHTML-WZUDvGVj.1449756623.png)
 ![PDF to HTML Converter](http://picpaste.com/pics/PDFtoHTML-WZUDvGVj.1449756623.png)
 
 ### System Requirements
