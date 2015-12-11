@@ -13,8 +13,16 @@ The release of this application supports the following features.
 * Display generated HTML in client web browser.
 * Jquery file upload, progressbar, HTML display
 
-### REST Web API Architecture
-In recent years, it has become clear that HTTP is not just for serving up HTML pages. It is also a powerful platform for building Web APIs, using a handful of verbs (GET, POST, and so forth) plus a few simple concepts such as URIs and headers. ASP.NET Web API is a set of components that simplify HTTP programming. Because it is built on top of the ASP.NET MVC runtime, Web API automatically handles the low-level transport details of HTTP. At the same time, Web API naturally exposes the HTTP programming model. In fact, one goal of Web API is to not abstract away the reality of HTTP. As a result, Web API is both flexible and easy to extend. In this hands-on lab, you will use Web API to build a simple REST API for a contact manager application. You will also build a client to consume the API. The REST architectural style has proven to be an effective way to leverage HTTP - although it is certainly not the only valid approach to HTTP. The contact manager will expose the RESTful for listing, adding and removing contacts, among others. This lab requires a basic understanding of HTTP, REST, and assumes you have a basic working knowledge of HTML, JavaScript, and jQuery.
+### Solution Architecture (REST Web API)
+
+ASP.NET Web API is a set of components that simplify HTTP programming, It is also a powerful platform for building Web APIs, using a handful of verbs (GET, POST, and so forth) plus a few simple concepts such as URIs and headers. It is built on top of the ASP.NET MVC runtime, Web API automatically handles the low-level transport details of HTTP and exposes the HTTP programming model to use in HTML, JavaScript, and jQuery.
+
+#### This Solution Architecture
+* REST Web API Service call from JQuery
+* JQuery AJAX Call to API method **/api/PDFtoHTML/ConvertPDFtoHTMLAndView**
+* At Server Side PDF file process to generate HTML from PDF using [Aspose.Pdf API for .NET](http://www.aspose.com/.net/pdf-component.aspx).
+* Web API returns generated HTML to Client. 
+* Client Browser renders the generated HTML to display out put.
 
 [REST Web API Architecture](http://picpaste.com/pics/RESTWebAPIArchitecture-a6hrCmUm.1449832692.PNG)
 
