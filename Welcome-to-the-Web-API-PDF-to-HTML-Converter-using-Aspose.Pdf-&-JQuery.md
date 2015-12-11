@@ -84,7 +84,7 @@ ASP.NET Web API is a set of components that simplify HTTP programming, It is als
 
 [PDF to HTML Converter](http://picpaste.com/pics/PDFtoHTML-WZUDvGVj.1449756623.png)
 
-![PDF to HTML Converter](http://picpaste.com/pics/PDFtoHTML-WZUDvGVj.1449756623.png)
+![PDF to HTML Converter](http://s17.postimg.org/r8xo8ysz3/PDFto_HTML.png)
 
 ### System Requirements
 In order to setup Web API PDF to HTML Converter using Aspose.Pdf & JQuery solution you need to have the following requirements met:
